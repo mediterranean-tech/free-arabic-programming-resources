@@ -238,6 +238,7 @@ Libraries for working with Arabic language text and data.
 
 * [Barmej](https://www.barmej.com/)  - Barmej is an online platform with courses for learning to program online.
 * [Coded](https://www.joincoded.com/) - join coded is an online bootcamp for programming for the MENA region.
+* [CodeMasr](https://codemaser.xyz) - A free Arabic programming academy: 8 courses, 1,078 lessons (about 149 hours), all lessons open without an account, more than 370 of them with a written Arabic explanation and over 600 with an exercise you solve in the browser. Videos are the original creators' (Elzero Web School, Hassouna Academy, Adel Nasim), embedded from YouTube; CodeMasr contributes the ordering, explanations and practice. Free to use; the optional paid tier covers AI tooling only.
 * [Gammal Tech](https://www.gammal.tech/) - Online Programming Courses in Arabic : دورات البرمجة على الإنترنت باللغة العربية
 * [Hsoub Academy](http://academy.hsoub.com/) - Hight quality tutorials about programing, DevOps, UX and Design, and Freelancing.
 
